@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="./hero.svg" width="100%" alt="b-choung — Professionally curious. Occasionally wobbly." />
+ <img width="100%" alt="bchoung github" src="https://github.com/user-attachments/assets/9d6499ed-094f-4839-b86a-680e2f04ad83" />
 
   <br />
   <br />
